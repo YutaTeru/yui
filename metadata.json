@@ -1,0 +1,5 @@
+{
+  "name": "Supabase Audio Player",
+  "description": "A sleek, simple web application to browse and play audio files stored in a Supabase storage bucket. The list updates automatically to reflect the contents of the bucket.",
+  "requestFramePermissions": []
+}
